@@ -8,6 +8,8 @@
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | Actualizar un registro existente | Si |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | Eliminar un registro | Si |
 GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
+## Probar la API
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
 ## Recursos
 <details>
 <summary><strong>1. Areas</strong></summary>
@@ -154,5 +156,3 @@ GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | `/cursos/{id}` | Actualizar un curso existente |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | `/cursos/{id}` | Eliminar un curso |
 </details>
-## Probar la API
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
