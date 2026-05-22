@@ -1,4 +1,6 @@
 # BackPlanificar API
+## Probar la API
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
 **Base URL:** `http://localhost:8000/api`
 ## Metodos HTTP
 | Metodo | Para que sirve | Modifica datos? |
