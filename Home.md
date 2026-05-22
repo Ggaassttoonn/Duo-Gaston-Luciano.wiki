@@ -9,7 +9,7 @@
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | Eliminar un registro | Si |
 GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
 ## Probar la API
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/48765039/2sBXwjvtT1)
 ## Recursos
 <details>
 <summary><strong>1. Areas</strong></summary>
