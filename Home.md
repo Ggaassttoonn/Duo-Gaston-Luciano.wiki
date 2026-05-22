@@ -1,6 +1,4 @@
 # BackPlanificar API
-## Probar la API
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
 **Base URL:** `http://localhost:8000/api`
 ## Metodos HTTP
 | Metodo | Para que sirve | Modifica datos? |
@@ -156,3 +154,5 @@ GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | `/cursos/{id}` | Actualizar un curso existente |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | `/cursos/{id}` | Eliminar un curso |
 </details>
+## Probar la API
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/...)
