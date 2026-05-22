@@ -1,6 +1,5 @@
 # BackPlanificar API
 **Base URL:** `http://localhost:8000/api`
----
 ## Metodos HTTP
 | Metodo | Para que sirve | Modifica datos? |
 |:------:|----------------|:---------------:|
@@ -8,8 +7,7 @@
 | <span style="color:#FCA130;font-weight:bold">POST</span> | Crear un nuevo registro | Si |
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | Actualizar un registro existente | Si |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | Eliminar un registro | Si |
-> GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
----
+GET no modifica nada. POST crea. PUT actualiza. DELETE borra.
 ## Recursos
 <details>
 <summary><strong>1. Areas</strong></summary>
@@ -22,7 +20,7 @@
 | <span style="color:#49CC90;font-weight:bold">GET</span> | `/areas/{id}/edit` | Preparar edicion de area |
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | `/areas/{id}` | Actualizar un area existente |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | `/areas/{id}` | Eliminar un area |
-**Ejemplo:** `POST /api/areas` con body `{ "nombre": "Matematica" }` crea un area nueva.
+`POST /api/areas` con body `{ "nombre": "Matematica" }` crea un area nueva.
 </details>
 <details>
 <summary><strong>2. Cargos</strong></summary>
@@ -156,20 +154,3 @@
 | <span style="color:#FCA130;font-weight:bold">PUT</span> | `/cursos/{id}` | Actualizar un curso existente |
 | <span style="color:#F93E3E;font-weight:bold">DELETE</span> | `/cursos/{id}` | Eliminar un curso |
 </details>
----
-## Resumen
-| # | Recurso | Endpoints |
-|:-:|---------|:---------:|
-| 1 | Areas | `/areas` |
-| 2 | Cargos | `/cargos` |
-| 3 | Personas | `/personas` |
-| 4 | Persona-Cargos | `/persona-cargos` |
-| 5 | Situaciones de Revista | `/sit-revistas` |
-| 6 | Planificaciones Diarias | `/planificaciones-diarias` |
-| 7 | Planificaciones Anuales | `/planificaciones-anuales` |
-| 8 | Persona-Cargo-Cursados | `/persona-cargo-cursados` |
-| 9 | Estados Diarios | `/estados-diarias` |
-| 10 | Cursados | `/cursados` |
-| 11 | Estados Anuales | `/estados-anuales` |
-| 12 | Cursos | `/cursos` |
-**Total:** 12 recursos x 7 endpoints = **84 endpoints**
